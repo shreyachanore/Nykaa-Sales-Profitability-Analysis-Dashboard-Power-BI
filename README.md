@@ -42,15 +42,20 @@ The objective of this project is to transform raw e-commerce data into meaningfu
 
 ![KPI Overview](Screenshots/KPI_Overview.png.png).
 
-Provides a summary of sales, cost, margin, ratings, and total products.
+- Displays overall business performance including total sales, cost, margin, and quantity sold.
+- Highlights total products, ratings, and customer reviews to measure engagement.
+- Shows average margin %, discount %, and average customer rating.
+- Provides a quick summary of overall profitability and business health.
 
----
 
 ## 2 Category & Brand Analysis
 
 ![Category and Brand Analysis](Screenshots/Category_And_Brand_Analysis.png.png)
 
-Shows distribution of sales across categories and leading brands such as Mamaearth, The Body Shop, Plum, Lakme, and L’Oreal.
+- Displays overall business performance including total sales, cost, margin, and quantity sold.
+- Highlights total products, ratings, and customer reviews to measure engagement.
+- Shows average margin %, discount %, and average customer rating.
+- Provides a quick summary of overall profitability and business health.
 
 ---
 
@@ -58,10 +63,10 @@ Shows distribution of sales across categories and leading brands such as Mamaear
 
 ![Margin and Profit Insights](Screenshots/Margin_And_Profit_Insights.png.png)
 
-Highlights:
-- Cost vs Selling Price comparison
-- Top 10 high-margin products
-- Margin % across categories
+- Compares total cost price and selling price to evaluate profitability.
+- Identifies top 10 high-margin products.
+- Displays margin percentage across different categories.
+- Helps in recognizing products contributing highest profit.
 
 ---
 
@@ -69,11 +74,10 @@ Highlights:
 
 ![Rating and Customer Insights](Screenshots/Rating_And_Customer_Insights.png.png)
 
-Analyzes:
-- Top-rated products
-- Review vs rating comparison
-- Gender-based product distribution
-- Size-wise pricing trend
+- Analyzes top-rated products and customer review volume.
+- Compares average ratings across categories.
+- Shows relationship between rating performance and margin percentage.
+- Helps measure customer satisfaction and product popularity.
 
 ---
 
@@ -81,11 +85,10 @@ Analyzes:
 
 ![Quantity and Brand Distribution](Screenshots/Quantity_And_Brand_Distribution.png.png)
 
-Displays:
-- Quantity sold by brand
-- Category-wise quantity distribution
-- Brand contribution summary table
-
+- Displays total quantity sold by brand.
+- Shows category-wise quantity distribution.
+- Identifies brands with highest product demand.
+- Helps understand overall customer purchase behavior.
 ---
 
 #  Key Insights
