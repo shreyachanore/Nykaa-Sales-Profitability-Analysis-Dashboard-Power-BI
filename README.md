@@ -40,7 +40,7 @@ The objective of this project is to transform raw e-commerce data into meaningfu
 
 ## 1️ KPI Overview
 
-![KPI Overview](Screenshots/KPI_Overview.png)
+![KPI Overview](Screenshots/KPI_Overview.png.png).
 
 Provides a summary of sales, cost, margin, ratings, and total products.
 
@@ -48,7 +48,7 @@ Provides a summary of sales, cost, margin, ratings, and total products.
 
 ## 2 Category & Brand Analysis
 
-![Category and Brand Analysis](Screenshots/Category_And_Brand_Analysis.png)
+![Category and Brand Analysis](Screenshots/Category_And_Brand_Analysis.png.png)
 
 Shows distribution of sales across categories and leading brands such as Mamaearth, The Body Shop, Plum, Lakme, and L’Oreal.
 
@@ -56,7 +56,7 @@ Shows distribution of sales across categories and leading brands such as Mamaear
 
 ## 3 Margin & Profit Insights
 
-![Margin and Profit Insights](Screenshots/Margin_And_Profit_Insights.png)
+![Margin and Profit Insights](Screenshots/Margin_And_Profit_Insights.png.png)
 
 Highlights:
 - Cost vs Selling Price comparison
@@ -67,7 +67,7 @@ Highlights:
 
 ## 4 Rating & Customer Insights
 
-![Rating and Customer Insights](Screenshots/Rating_And_Customer_Insights.png)
+![Rating and Customer Insights](Screenshots/Rating_And_Customer_Insights.png.png)
 
 Analyzes:
 - Top-rated products
@@ -79,7 +79,7 @@ Analyzes:
 
 ## 5 Quantity & Brand Distribution
 
-![Quantity and Brand Distribution](Screenshots/Quantity_And_Brand_Distribution.png)
+![Quantity and Brand Distribution](Screenshots/Quantity_And_Brand_Distribution.png.png)
 
 Displays:
 - Quantity sold by brand
